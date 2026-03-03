@@ -2,10 +2,12 @@ package lexer
 
 import (
 	"testing"
+
+	"github.com/professor-booty/phantom/token"
 )
 
-func TextNextToken(t *testing.T) {
-	imput := `=+(){},;`
+func TestNextToken(t *testing.T) {
+	input := `=+(){},;`
 
 	tests := []struct {
 		expectedType    token.TokenType
