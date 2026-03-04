@@ -7,7 +7,6 @@ import (
 )
 
 func TestNextToken(t *testing.T) {
-	//input := `=+(){},;`
 	input := `let five = 5;
 let ten = 10;
 
@@ -33,16 +32,6 @@ if (5 < 10) {
 		expectedType    token.TokenType
 		expectedLiteral string
 	}{
-		//{token.ASSIGN, "="},
-		//{token.PLUS, "+"},
-		//{token.LPAREN, "("},
-		//{token.RPAREN, ")"},
-		//{token.LBRACE, "{"},
-		//{token.RBRACE, "}"},
-		//{token.COMMA, ","},
-		//{token.SEMICOLON, ";"},
-		//{token.EOF, ""},
-
 		{token.LET, "let"},
 		{token.IDENT, "five"},
 		{token.ASSIGN, "="},
